@@ -1,0 +1,99 @@
+competitors:
+  - id: marazzi
+    name: Marazzi
+    base_url: https://www.marazzi.com
+    agent_class: MarazziAgent
+    schedule: "0 6 * * *"
+    enabled: true
+    targets:
+      product_urls:
+        - /en/collections
+        - /en/tiles/floor-tiles
+        - /en/tiles/wall-tiles
+        - /en/tiles/outdoor-tiles
+      rss_feeds:
+        - https://www.marazzi.com/en/news/rss
+      catalog_page: /en/download-centre
+      sitemap: /sitemap.xml
+
+  - id: emilceramica
+    name: Emilceramica
+    base_url: https://www.emilceramica.com
+    agent_class: EmilceramicaAgent
+    schedule: "0 7 * * *"
+    enabled: true
+    targets:
+      product_urls:
+        - /en/collections
+        - /en/products
+      rss_feeds: []
+      catalog_page: /en/download
+      sitemap: /sitemap.xml
+
+  - id: ragno
+    name: Ragno
+    base_url: https://www.ragno.it
+    agent_class: RagnoAgent
+    schedule: "0 7 * * *"
+    enabled: true
+    targets:
+      product_urls:
+        - /en/collections
+        - /en/products
+      rss_feeds: []
+      catalog_page: /en/download
+      sitemap: /sitemap.xml
+
+  - id: florim
+    name: Florim
+    base_url: https://www.florim.com
+    agent_class: FlorimAgent
+    schedule: "0 8 * * *"
+    enabled: true
+    targets:
+      product_urls:
+        - /en/products
+        - /en/collections
+      rss_feeds:
+        - https://www.florim.com/en/news/rss
+      catalog_page: /en/download
+      sitemap: /sitemap.xml
+
+  - id: atlas_concord
+    name: Atlas Concord
+    base_url: https://www.atlasconcorde.com
+    agent_class: AtlasConcordAgent
+    schedule: "0 8 * * *"
+    enabled: true
+    targets:
+      product_urls:
+        - /en/collections
+        - /en/products
+      rss_feeds: []
+      catalog_page: /en/downloads
+      sitemap: /sitemap.xml
+
+  - id: iris_ceramica
+    name: Iris Ceramica
+    base_url: https://www.irisceramica.com
+    agent_class: IrisCeramicaAgent
+    schedule: "0 9 * * *"
+    enabled: true
+    targets:
+      product_urls:
+        - /en/collections
+        - /en/products
+      rss_feeds: []
+      catalog_page: /en/downloads
+      sitemap: /sitemap.xml
+
+# Data types to extract for each competitor
+extraction:
+  types:
+    - products
+    - news
+    - prices
+    - certifications
+  max_products_per_run: 200
+  max_news_per_run: 50
+  pdf_max_pages: 100
